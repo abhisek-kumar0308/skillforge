@@ -22,7 +22,23 @@ Every SkillForge project is independent, reusable, and designed to work seamless
 | 🚀 Startup OS | AI-powered resources for founders and startups. | 🚧 Planned |
 
 ---
+## 🚧 Current Status
 
+SkillForge is actively under development.
+
+The ecosystem currently includes one flagship project, with additional repositories planned as the ecosystem grows.
+
+**Available**
+- 🏗️ Portfolio OS
+
+**In Development**
+- 📈 Marketing OS
+- 🛒 Ecommerce OS
+- 💼 Career OS
+- 🎨 Design OS
+- 🚀 Startup OS
+
+---
 ## 🎯 Our Philosophy
 
 SkillForge follows a few simple principles:
